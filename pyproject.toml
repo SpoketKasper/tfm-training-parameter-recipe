@@ -1,0 +1,16 @@
+[project]
+name = "tabpfn-scaling-prescriptions"
+version = "0.1.0"
+description = "Hyperparameter prescriptions using TabPFN to smooth the data. Applied to data from Hog et al. (2026)."
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "python-dotenv>=1.0",
+    "tabpfn-client>=0.11",
+    "torch>=2.0",
+]
+
+[tool.setuptools]
+py-modules = ["data", "methods", "metrics", "presentation", "main"]

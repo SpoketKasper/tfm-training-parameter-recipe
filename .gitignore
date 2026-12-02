@@ -1,0 +1,10 @@
+.env
+data/
+outputs/
+*.png
+*.pkl
+*.csv
+*.csv.gz
+__pycache__/
+.venv/
+*.egg-info/
